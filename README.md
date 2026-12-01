@@ -11,6 +11,7 @@
 | [Simulado_da_1_Prova_de_Prog.Estruturada_em_C](Simulado_da_1_Prova_de_Prog.Estruturada_em_C) | Simulado da 1ª prova de Programação Estruturada |
 | [Exercicios_de_Ponteiros_em_C](Exercicios_de_Ponteiros_em_C) | Ponteiros, passagem por referência e aritmética de ponteiros |
 | [Exercicios_de_Alocacao_de_Memoria_em_C](Exercicios_de_Alocacao_de_Memoria_em_C) | Alocação dinâmica com `malloc`, `calloc`, `realloc` e `free` |
+| [Exercicios_Struct_C](Exercicios_Struct_C) | Registros com `struct`, vetores de registros e estruturas aninhadas |
 
 Cada pasta tem um README com a lista dos exercícios.
 
