@@ -1,6 +1,6 @@
 # Exercícios Avulsos em C
 
-Exercícios avulsos de funções, condicionais e primeiros cadastros com `struct`.
+Exercícios avulsos de funções, condicionais, primeiros cadastros com `struct` e uma lista encadeada.
 
 ## Lista de exercícios
 
@@ -18,6 +18,8 @@ Exercícios avulsos de funções, condicionais e primeiros cadastros com `struct
 | `Exercicio_Qual_dia_da_semana_que_voce_nasceu.c` | Descobre o dia da semana de uma data de nascimento, com validação da data |
 | `Exercicio_de_Struct-Cadastro_de_Livros_com_Menu.c` | Cadastro de livros com `struct` e menu de opções |
 | `Exercicio_de_struct-Cadastro_de_produtos.c` | Cadastro de produtos com `struct` |
+| `Exercicio_de_Struct-Remover_Livro_por_ID.c` | Remove um livro de um vetor de `struct` pelo ID e mostra os que restaram (Unifatecie) |
+| `Exercicio_de_Lista_Encadeada-Cadastro_de_Produtos.c` | Cadastro de produtos numa lista encadeada, com inserção em ordem de código (Unifatecie) |
 
 ## Como compilar e executar
 

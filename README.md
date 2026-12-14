@@ -7,7 +7,7 @@
 
 | Pasta | Assunto |
 |---|---|
-| [Exercicios_Avulsos_em_C](Exercicios_Avulsos_em_C) | Funções, condicionais e primeiros cadastros com `struct` |
+| [Exercicios_Avulsos_em_C](Exercicios_Avulsos_em_C) | Funções, condicionais, primeiros cadastros com `struct` e uma lista encadeada |
 | [Simulado_da_1_Prova_de_Prog.Estruturada_em_C](Simulado_da_1_Prova_de_Prog.Estruturada_em_C) | Simulado da 1ª prova de Programação Estruturada |
 | [Exercicios_de_Ponteiros_em_C](Exercicios_de_Ponteiros_em_C) | Ponteiros, passagem por referência e aritmética de ponteiros |
 | [Exercicios_de_Alocacao_de_Memoria_em_C](Exercicios_de_Alocacao_de_Memoria_em_C) | Alocação dinâmica com `malloc`, `calloc`, `realloc` e `free` |
