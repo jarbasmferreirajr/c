@@ -12,6 +12,7 @@
 | [Exercicios_de_Ponteiros_em_C](Exercicios_de_Ponteiros_em_C) | Ponteiros, passagem por referência e aritmética de ponteiros |
 | [Exercicios_de_Alocacao_de_Memoria_em_C](Exercicios_de_Alocacao_de_Memoria_em_C) | Alocação dinâmica com `malloc`, `calloc`, `realloc` e `free` |
 | [Exercicios_Struct_C](Exercicios_Struct_C) | Registros com `struct`, vetores de registros e estruturas aninhadas |
+| [Introducao_a_Programacao_IFSC](Introducao_a_Programacao_IFSC) | Introdução à Programação no IFSC: `do while`, `switch case`, matrizes, uma calculadora de frações e uma pesquisa de satisfação |
 
 Cada pasta tem um README com a lista dos exercícios.
 
